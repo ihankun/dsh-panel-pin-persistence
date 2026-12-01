@@ -1,0 +1,51 @@
+{
+  "name": "dsh-panel-pin-persistence",
+  "version": "0.1.0",
+  "description": "Persist DeepSeek Harness sidebar panel pin state across restarts.",
+  "license": "MIT",
+  "author": "ihankun",
+  "type": "module",
+  "main": "lib/index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "icon.svg",
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-bundle",
+    "dsh-plugin",
+    "sidebar",
+    "pins",
+    "persistence"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ihankun/dsh-panel-pin-persistence.git"
+  },
+  "engines": {
+    "dsh": ">=0.2.3-alpha.3"
+  },
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  }
+}
